@@ -56,11 +56,20 @@ footer p+p{margin-top:8px}
 article .btn{font-size:18px;font-weight:800;margin-top:0}
 .join{margin-left:auto;color:#e3c78a;font-weight:700;text-decoration:none;border:1px solid #dcb974;border-radius:10px;padding:9px 14px}
 @media(max-width:600px){.join{margin-left:0}}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:14px}
+.bar .row{margin-top:0;align-items:center}.bar button{height:40px;padding:0 16px}
+#modes{gap:4px;padding:4px;border:1px solid #2b5a49;border-radius:12px;background:#0a3327}
+#modes button{height:32px;border-color:transparent;border-radius:8px;background:transparent}
+#modes button[aria-pressed=true]{background:#dcb974}
+.join,input{height:42px}.join{display:inline-flex;align-items:center}
+@media(max-width:600px){#modes{width:100%}#modes button{flex:1}#chips{max-width:100%}}
+@media(max-width:600px){header{position:static}}
+h1{font-size:clamp(28px,4vw,46px)}.sub{font-size:clamp(15px,1.7vw,20px);margin-top:4px;color:#c3d5cb}
+@media(min-width:601px){header{position:static}}
 </style></head><body>
 <header><div class="top"><div><h1>Наследие Китая</h1><div class="sub">1000 лет традиций китайской медицины · JIMON GROUP</div></div>
 <a class="join" href="https://api74.github.io/partner/">Стать партнёром →</a><input id="q" type="search" placeholder="Поиск: коллаген, чай, женьшень…" aria-label="Поиск"></div>
-<div class="row" id="modes"><button data-m="c" aria-pressed="true">По назначению</button><button data-m="l" aria-pressed="false">По линейкам</button></div>
-<div class="row" id="chips"></div><div id="panel" hidden></div></header>
+<div class="bar"><div class="row" id="modes"><button data-m="c" aria-pressed="true">По назначению</button><button data-m="l" aria-pressed="false">По линейкам</button></div><div class="row" id="chips"></div></div><div id="panel" hidden></div></header>
 <main><div id="count"></div><div id="grid"></div></main>
 <footer><p class="partner"><b>Сайт независимого партнёра JIMON GROUP.</b> Не является официальным сайтом компании. Партнёр не является её сотрудником, филиалом или представительством. Названия и изображения продукции принадлежат их правообладателям.</p><p>Цены включают банковские комиссии, конвертацию и доставку из Китая до Новосибирска. Актуальную цену и доставку в ваш город уточняйте при заказе.</p><p>Информация ознакомительная, не оферта и не медицинская рекомендация. Назначение указано по материалам компании и партнёров и не является медицинской рекомендацией. Продукция не является лекарством. Перед применением прочитайте инструкцию и посоветуйтесь с врачом, особенно при беременности, болезнях, аллергии и приёме лекарств.</p>
 <p>Вопросы и заказ: <a href="https://t.me/Nikitin_Maksim" target="_blank" rel="noopener">Максим в Telegram</a></p></footer>
